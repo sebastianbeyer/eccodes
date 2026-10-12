@@ -38,3 +38,28 @@
 	 typeOfFirstFixedSurface = 1 ;
 	 typeOfStatisticalProcessing = 6 ;
 }
+
+# --- added locally for the extremesDT surface portfolio
+# asn/src/fal have no DestinE definition; entries copied verbatim from
+# grib2/localConcepts/ecmf/units.def so they can be encoded as climate-dt.
+#Snow albedo
+'(0 - 1)' = {
+	 localTablesVersion = 1 ;
+	 discipline = 0 ;
+	 parameterCategory = 19 ;
+	 parameterNumber = 192 ;
+	}
+#Skin reservoir content
+'m of water equivalent' = {
+	 localTablesVersion = 1 ;
+	 discipline = 2 ;
+	 parameterCategory = 0 ;
+	 parameterNumber = 205 ;
+	}
+#Forecast albedo
+'(0 - 1)' = {
+	 localTablesVersion = 1 ;
+	 discipline = 0 ;
+	 parameterCategory = 19 ;
+	 parameterNumber = 193 ;
+	}
